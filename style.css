@@ -4,6 +4,7 @@
   padding: 0;
   box-sizing: border-box;
   font-family: "Space Grotesk", sans-serif;
+  border: none;
 }
 
 header {
@@ -49,19 +50,20 @@ header .box-header {
 
 main .cards {
   background-color: #f1f8e9;
-  display: flex;
-  align-items: center;
-  justify-content: space-evenly;
+  text-align: center;
+  width: 100vw;
   height: 80vh;
+  padding-top: 140px;
+}
+main .cards .card {
+  display: inline-block;
+  margin: 0 70px;
 }
 main .forms {
   background-color: #e8f5e9;
   text-align: center;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: space-evenly;
   height: 80vh;
+  padding-top: 70px;
 }
 main .forms h2 {
   font-size: 2rem;
@@ -69,29 +71,32 @@ main .forms h2 {
 main .forms p {
   color: #767676;
   font-size: 1rem;
+  display: block;
   width: 40%;
+  margin: 0 30%;
 }
 main .forms form {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
+  display: inline-block;
+  text-align: center;
   width: 40%;
-  height: 60%;
+  height: auto;
 }
 main .forms form input {
-  border: none;
-  border-radius: 30px;
   font-size: 1.4rem;
   font-weight: bold;
+  border-radius: 30px;
+  width: 40rem;
   padding: 18px 30px;
+  margin-top: 30px;
 }
 main .forms form select {
   color: #767676;
   font-size: 1.4rem;
   font-weight: bold;
-  border: none;
   border-radius: 30px;
-  padding: 18px 30px;
+  width: 40rem;
+  padding: 18px 28px;
+  margin-top: 30px;
 }
 main .forms form button {
   background-color: #66bb6a;
@@ -100,7 +105,9 @@ main .forms form button {
   font-weight: bold;
   border: none;
   border-radius: 30px;
+  width: 40rem;
   padding: 18px 30px;
+  margin-top: 30px;
   cursor: pointer;
 }
 main .forms form button:hover {
